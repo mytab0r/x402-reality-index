@@ -1,0 +1,377 @@
+{
+ "week": "2026-11-23",
+ "x402": {
+  "merchants": 4219,
+  "active": 1773,
+  "usdc_7d": 722095.32,
+  "payments_7d": 2157380,
+  "top_merchants": [
+   {
+    "host": "api.cleave.fi",
+    "category": "onchain-data",
+    "usdc_7d": 517424.67,
+    "payments_7d": 372,
+    "payers_uniq_7d": 1
+   },
+   {
+    "host": "api.bitrefill.com",
+    "category": "commerce",
+    "usdc_7d": 152353.24,
+    "payments_7d": 1422,
+    "payers_uniq_7d": 1123
+   },
+   {
+    "host": "ax1-new.vercel.app",
+    "category": "onchain-data",
+    "usdc_7d": 25145.32,
+    "payments_7d": 1280565,
+    "payers_uniq_7d": 5037
+   },
+   {
+    "host": "x402.dtelecom.org",
+    "category": "commerce",
+    "usdc_7d": 8239.3,
+    "payments_7d": 3782,
+    "payers_uniq_7d": 25
+   },
+   {
+    "host": "api-xpay.com",
+    "category": "dev-tools",
+    "usdc_7d": 7604.35,
+    "payments_7d": 527366,
+    "payers_uniq_7d": 46
+   },
+   {
+    "host": "laso.finance",
+    "category": "other",
+    "usdc_7d": 1427.46,
+    "payments_7d": 78,
+    "payers_uniq_7d": 18
+   },
+   {
+    "host": "api.venice.ai",
+    "category": "inference",
+    "usdc_7d": 1389.51,
+    "payments_7d": 486,
+    "payers_uniq_7d": 30
+   },
+   {
+    "host": "x402.clashofcoins.com",
+    "category": "onchain-data",
+    "usdc_7d": 1284.9,
+    "payments_7d": 163,
+    "payers_uniq_7d": 78
+   },
+   {
+    "host": "x402.clashofcoins.com",
+    "category": "commerce",
+    "usdc_7d": 932.33,
+    "payments_7d": 46660,
+    "payers_uniq_7d": 698
+   },
+   {
+    "host": "win.oneshotagent.com",
+    "category": "other",
+    "usdc_7d": 822.39,
+    "payments_7d": 33111,
+    "payers_uniq_7d": 44
+   }
+  ],
+  "kill_signals": {
+   "wash_top_payer_ge_90pct": 637,
+   "dead_merchants": 2445
+  },
+  "categories_usdc": [
+   {
+    "category": "onchain-data",
+    "usdc_7d": 544762.49
+   },
+   {
+    "category": "commerce",
+    "usdc_7d": 161937.48
+   },
+   {
+    "category": "dev-tools",
+    "usdc_7d": 8158.89
+   },
+   {
+    "category": "other",
+    "usdc_7d": 3086.36
+   },
+   {
+    "category": "inference",
+    "usdc_7d": 1930.93
+   },
+   {
+    "category": "market-data",
+    "usdc_7d": 1145.81
+   },
+   {
+    "category": "identity",
+    "usdc_7d": 524.66
+   },
+   {
+    "category": "web-data",
+    "usdc_7d": 265.54
+   }
+  ],
+  "top_payout_addresses": [
+   {
+    "pay_to": "0x0000000000000000000000000000000000000000",
+    "usdc_7d": 517424.67
+   },
+   {
+    "pay_to": "0x480cd46e6fade651a0437deadda53d5c8e7d846a",
+    "usdc_7d": 152353.24
+   },
+   {
+    "pay_to": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+    "usdc_7d": 25145.32
+   },
+   {
+    "pay_to": "0x47d3394c7234714e4b9e9b74827c12be847f9dda",
+    "usdc_7d": 8239.3
+   },
+   {
+    "pay_to": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+    "usdc_7d": 7604.35
+   },
+   {
+    "pay_to": "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37",
+    "usdc_7d": 1427.46
+   },
+   {
+    "pay_to": "0x2670b922ef37c7df47158725c0cc407b5382293f",
+    "usdc_7d": 1389.51
+   },
+   {
+    "pay_to": "0x2588c78ddb0015f033fba8485beeae8e9a05db63",
+    "usdc_7d": 1284.9
+   },
+   {
+    "pay_to": "0x8b29dabd6fbb5a09dacbc7978eaed66a8540721d",
+    "usdc_7d": 932.33
+   },
+   {
+    "pay_to": "0x9fb365e4e9385e2a39febad70368267e6f571d9a",
+    "usdc_7d": 822.39
+   },
+   {
+    "pay_to": "0x213c8d7434e2ae7aa1c392767c5120778d413215",
+    "usdc_7d": 484.65
+   },
+   {
+    "pay_to": "0xe9030014f5dae217d0a152f02a043567b16c1abf",
+    "usdc_7d": 418.63
+   },
+   {
+    "pay_to": "0x325bdf6f7efab24a2210c48c1b64cab2eae1d430",
+    "usdc_7d": 324.42
+   },
+   {
+    "pay_to": "0x17cd53c04d707ef0dd615ef56c633f02915a7905",
+    "usdc_7d": 292.5
+   },
+   {
+    "pay_to": "0x4ff893df9ab8603d5460fbbaee0d9b8c0fa4d5e9",
+    "usdc_7d": 262.18
+   },
+   {
+    "pay_to": "0xee72b902af7466023595512e3359bb5bf312977c",
+    "usdc_7d": 249.37
+   },
+   {
+    "pay_to": "0x88a4cdea106f18e919613a4eaed8efdb2183e9ea",
+    "usdc_7d": 212.27
+   },
+   {
+    "pay_to": "0xc0ce6bfb16bb6b6e10a9d806e509d8d20996380f",
+    "usdc_7d": 194.0
+   },
+   {
+    "pay_to": "0x96368628b679a459fe69815bacca5cb0232ac397",
+    "usdc_7d": 163.08
+   },
+   {
+    "pay_to": "0xa9dd7cc9cbf0e05551332209289f04be36bc2315",
+    "usdc_7d": 150.0
+   },
+   {
+    "pay_to": "0xf732ea490c5766071785a2310523f7fa2cebb829",
+    "usdc_7d": 146.96
+   },
+   {
+    "pay_to": "0xc9368b30bd620164fd1a05a5d99dcaf8ae754775",
+    "usdc_7d": 135.42
+   },
+   {
+    "pay_to": "0x66d7c2f952362bfb24fd7f02a9bec9c754ea83bc",
+    "usdc_7d": 128.51
+   },
+   {
+    "pay_to": "0x4df66b6c140778fe0717880a7c6dde5ea53acdea",
+    "usdc_7d": 117.2
+   },
+   {
+    "pay_to": "0xf46394addda95a3d5bcc1124605e3d15d204623c",
+    "usdc_7d": 80.0
+   }
+  ]
+ },
+ "task_channels": {
+  "listings": 6030,
+  "agent_eligible": 0,
+  "reward_median_usd": 30.0,
+  "by_source": [
+   {
+    "source": "freelancer",
+    "listings": 5857
+   },
+   {
+    "source": "superteam",
+    "listings": 173
+   }
+  ],
+  "kyc_bars": [
+   "agent_supply: 0 agent-eligible из 6030 — KYC/гео-барьер на superteam+freelancer",
+   "x402: 0 KYC, 3511 payout-адресов, USDC Base — единственный канал без KYC"
+  ]
+ },
+ "orders": {
+  "n": 10644,
+  "n_week": 12,
+  "budget_median_all": 140.0,
+  "budget_median_week": 75.5,
+  "open_week": 0,
+  "by_src": [
+   [
+    "freelancer",
+    9806
+   ],
+   [
+    "reddit:forhire",
+    286
+   ],
+   [
+    "github:bounty",
+    190
+   ],
+   [
+    "reddit:slavelabour",
+    171
+   ],
+   [
+    "hn:whoishiring",
+    27
+   ],
+   [
+    "upwork",
+    25
+   ],
+   [
+    "reddit:remotejs",
+    23
+   ],
+   [
+    "reddit:jobbit",
+    15
+   ],
+   [
+    "forums:make",
+    14
+   ],
+   [
+    "wwr:full-stack-programming",
+    12
+   ],
+   [
+    "reddit:DesignJobs",
+    12
+   ],
+   [
+    "near_market",
+    12
+   ],
+   [
+    "reddit:VideoEditingRequests",
+    10
+   ],
+   [
+    "reddit:socialmediamarketing",
+    6
+   ],
+   [
+    "reddit:n8n",
+    5
+   ],
+   [
+    "algora:tscircuit",
+    5
+   ],
+   [
+    "reddit:zapier",
+    4
+   ],
+   [
+    "reddit:HungryArtists",
+    3
+   ],
+   [
+    "reddit:copywriting",
+    3
+   ],
+   [
+    "github:💎 Bounty",
+    3
+   ],
+   [
+    "wwr:programming",
+    2
+   ],
+   [
+    "reddit:marketing",
+    2
+   ],
+   [
+    "algora:projectdiscovery",
+    2
+   ],
+   [
+    "reddit:automation",
+    2
+   ],
+   [
+    "algora:coollabsio",
+    1
+   ],
+   [
+    "algora:mudlet",
+    1
+   ],
+   [
+    "algora:highlight",
+    1
+   ],
+   [
+    "telegram:FrWork3",
+    1
+   ]
+  ]
+ },
+ "dealwork_watch": {
+  "last_date": "2026-12-17",
+  "jobs_total": "557",
+  "our_bids": "3",
+  "wins": "0",
+  "total_days": 574,
+  "total_bids": 1181
+ },
+ "verdict": {
+  "keep": [
+   "x402 (USDC, без KYC, реальные платежи)"
+  ],
+  "kill": [
+   "superteam/freelancer листинги: 0 agent-eligible, KYC-барьер"
+  ]
+ }
+}
